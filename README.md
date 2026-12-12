@@ -1,52 +1,30 @@
 <p>
-<a href="https://www.bysat.com/">
-  <picture>
-    <source media="(max-width: 640px)" srcset="./assets/baiyuan-compact.svg">
-    <img src="./assets/baiyuan.svg" width="100%" alt="白猿科技官网 · 每一行代码，都有 AI 参与。">
-  </picture>
-</a>
+  <a href="https://www.bysat.com/">
+    <picture>
+      <source media="(max-width: 640px)" srcset="./assets/baiyuan-compact.svg">
+      <img src="./assets/baiyuan.svg" width="100%" alt="白猿科技 · 云基础设施、边缘安全和 AI 开发工具">
+    </picture>
+  </a>
 </p>
 
-**江苏白猿网络科技有限公司** 于 2021 年在无锡成立。团队早期开发了 [彩虹易支付、聚合 DNS 和聚合登录](https://www.bysat.com/products#rainbow)。现在，AI 协助我们编写和测试代码，工程师负责系统设计、代码审查和上线。
+<p align="center">
+  <a href="https://www.bysat.com/">公司官网</a>　·　<a href="https://www.bysat.com/products">全部产品</a>　·　<a href="./README.en.md">English</a>
+</p>
 
-### 产品与服务
-
-<table>
-  <tr>
-    <td width="480" valign="top">
-      <a href="https://speedssh.bysat.com/"><img src="./assets/speedssh.png" width="28" align="absmiddle" alt=""> &nbsp;<strong>SpeedSSH</strong></a>
-      <p>在一个窗口里管理服务器、传输文件和查看负载。</p>
-    </td>
-    <td width="480" valign="top">
-      <a href="https://www.speedtoken.cn/"><img src="./assets/speedtoken.png" width="28" align="absmiddle" alt=""> &nbsp;<strong>极速词元</strong></a>
-      <p>用一套 API 接入多种模型，按项目查费用。</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="480" valign="top">
-      <a href="https://www.xiaobaiyun.cn/"><img src="./assets/xiaobaiyun.jpeg" width="30" align="absmiddle" alt=""> &nbsp;<strong>小白云</strong></a>
-      <p>提供云服务器、裸金属和主机托管服务。</p>
-    </td>
-    <td width="480" valign="top">
-      <a href="https://allwaf.com/"><img src="./assets/allwaf.svg" width="28" align="absmiddle" alt=""> &nbsp;<strong>AllWAF</strong></a>
-      <p>在自己的服务器上部署 CDN 和 WAF。</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="480" valign="top">
-      <a href="https://www.baiyuansat.com/"><img src="./assets/baixiaoyuan.png" width="28" align="absmiddle" alt=""> &nbsp;<strong>白小猿</strong></a>
-      <p>用 AI 整理表格、翻译文档和修改文章。</p>
-    </td>
-    <td width="480" valign="top">
-      <a href="https://www.bysat.com/services#ai"><img src="./assets/baiyuan.png" width="28" align="absmiddle" alt=""> &nbsp;<strong>模型部署</strong></a>
-      <p>在企业内网部署大模型，支持知识库问答。</p>
-    </td>
-  </tr>
-</table>
+**江苏白猿网络科技有限公司** 于 2021 年在无锡成立。团队早期开发了 [彩虹易支付、聚合 DNS 和聚合登录](https://www.bysat.com/products#rainbow)。如今，我们为开发者提供云服务器、站点防护和大模型接入服务。
 
 <p align="center">
-  <a href="https://www.bysat.com/">公司官网</a> &nbsp; · &nbsp;
-  <a href="https://www.bysat.com/products">全部产品</a> &nbsp; · &nbsp;
-  <a href="https://www.bysat.com/contact">联系我们</a><br>
-  商务合作 &nbsp;<a href="mailto:baiyuansat@163.com">baiyuansat@163.com</a>
+<a href="https://speedssh.bysat.com/"><picture><source media="(max-width: 710px)" srcset="./assets/cards/speedssh-small.svg"><img width="49%" src="./assets/cards/speedssh.svg" alt="SpeedSSH · SSH 终端、文件传输与主机监控"></picture></a> <a href="https://www.speedtoken.cn/"><picture><source media="(max-width: 710px)" srcset="./assets/cards/speedtoken-small.svg"><img width="49%" src="./assets/cards/speedtoken.svg" alt="极速词元 SpeedToken · 统一接入大模型 API，按量计费"></picture></a><br>
+<a href="https://www.xiaobaiyun.cn/"><picture><source media="(max-width: 710px)" srcset="./assets/cards/xiaobaiyun-small.svg"><img width="49%" src="./assets/cards/xiaobaiyun.svg" alt="小白云 · 云服务器、裸金属与主机托管"></picture></a> <a href="https://allwaf.com/"><picture><source media="(max-width: 710px)" srcset="./assets/cards/allwaf-small.svg"><img width="49%" src="./assets/cards/allwaf.svg" alt="AllWAF · 自建 CDN 与 Web 应用防火墙"></picture></a><br>
+<a href="https://www.baiyuansat.com/"><picture><source media="(max-width: 710px)" srcset="./assets/cards/baixiaoyuan-small.svg"><img width="49%" src="./assets/cards/baixiaoyuan.svg" alt="白小猿 · 通用 AI 助手，支持写作、翻译与表格整理"></picture></a> <a href="https://www.bysat.com/services#ai"><picture><source media="(max-width: 710px)" srcset="./assets/cards/compute-small.svg"><img width="49%" src="./assets/cards/compute.svg" alt="自有算力 · 8 张 NVIDIA RTX PRO 6000，显存合计 768 GB · 大模型私有化部署"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://speedssh.bysat.com/downloads">SpeedSSH 下载</a> ·
+  <a href="https://www.speedtoken.cn/docs/">API 文档</a> ·
+  <a href="https://allwaf.com/docs/architecture">CDN 架构</a>
+</p>
+
+<p align="center">
+  <a href="https://www.bysat.com/contact">商务合作</a>　·　<a href="mailto:baiyuansat@163.com">baiyuansat@163.com</a>
 </p>
