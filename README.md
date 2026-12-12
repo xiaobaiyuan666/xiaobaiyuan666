@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.bysat.com/">公司官网</a>　·　<a href="https://www.bysat.com/products">全部产品</a>　·　<a href="./README.en.md">English</a>
+  <a href="https://www.bysat.com/">官方网站</a>　·　<a href="https://www.bysat.com/products">全部产品</a>　·　<a href="./README.en.md">English</a>
 </p>
 
-**江苏白猿网络科技有限公司** 于 2021 年在无锡成立。团队自 2016 年起开发[彩虹易支付](https://pay.bysat.com/)，随后推出[聚合 DNS 和聚合登录](https://www.bysat.com/products#rainbow)。今天，我们也为开发者提供云服务器、站点防护和大模型接入服务。
+**白猿科技** 为开发者提供云服务器、站点防护和大模型接入服务。2016 年，我们开始开发[彩虹易支付](https://pay.bysat.com/)，随后推出[聚合 DNS 和聚合登录](https://www.bysat.com/products#rainbow)。
 
 <p align="center">
 <a href="https://speedssh.bysat.com/"><picture><source media="(max-width: 710px)" srcset="./assets/cards/speedssh-small.svg"><img width="49%" src="./assets/cards/speedssh.svg" alt="SpeedSSH · SSH 终端、文件传输与主机监控"></picture></a> <a href="https://www.speedtoken.cn/"><picture><source media="(max-width: 710px)" srcset="./assets/cards/speedtoken-small.svg"><img width="49%" src="./assets/cards/speedtoken.svg" alt="极速词元 SpeedToken · 模型 API 网关"></picture></a><br>

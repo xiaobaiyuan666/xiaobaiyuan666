@@ -11,7 +11,7 @@
   <a href="./README.md">简体中文</a> · <a href="https://www.bysat.com/products">Products</a> · <a href="mailto:baiyuansat@163.com">Contact</a>
 </p>
 
-**Jiangsu Baiyuan Network Technology Co., Ltd.** was founded in Wuxi, China, in 2021. Our team began developing [彩虹易支付](https://pay.bysat.com/) in 2016 and later built [DNS and sign-in tools](https://www.bysat.com/products#rainbow). Today we build software for teams running servers, protecting web applications and integrating AI models.
+**Baiyuan Tech** helps developers run servers, protect web applications and integrate AI models. Our team started building [彩虹易支付](https://pay.bysat.com/) in 2016 and later released [tools for DNS management and sign-in](https://www.bysat.com/products#rainbow).
 
 ### Developer tools
 
@@ -26,4 +26,4 @@
 - <img src="./assets/icons/xiaobaiyun.svg" width="26" align="absmiddle" alt=""> **[小白云](https://www.xiaobaiyun.cn/)** offers cloud servers, bare metal and colocation.
 - <img src="./assets/icons/compute.svg" width="26" align="absmiddle" alt=""> **[Private AI deployments](https://www.bysat.com/services#ai)** can run on your hardware or ours. Our inference server has eight NVIDIA RTX PRO 6000 GPUs with 768 GB of combined GPU memory.
 
-[Get in touch](mailto:baiyuansat@163.com) · [Company website](https://www.bysat.com/) · [About Baiyuan](https://www.bysat.com/about)
+[Get in touch](mailto:baiyuansat@163.com) · [Website](https://www.bysat.com/) · [About Baiyuan Tech](https://www.bysat.com/about)

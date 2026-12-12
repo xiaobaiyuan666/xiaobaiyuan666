@@ -87,7 +87,7 @@
     <g transform="translate(66 0)">
 
       <path d="M4 60h39" stroke="#52ddff" stroke-width="4"/>
-      <text x="61" y="68" class="latin" fill="#a7e0ff" font-size="21" letter-spacing="3.3" font-weight="700">WUXI, CHINA  /  EST. 2021</text>
+      <text x="61" y="69" fill="#a7e0ff" font-size="26" letter-spacing="6" font-weight="700">白猿科技</text>
       <text x="-2" y="177" fill="#fff" class="latin" font-size="86" letter-spacing="-2" font-weight="700">Baiyuan Tech</text>
       <text class="latin" x="3" y="239" fill="#d2edff" font-size="30" font-weight="500">Cloud  /  Edge security  /  AI tools</text>
     </g>
