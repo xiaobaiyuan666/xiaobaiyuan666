@@ -2,7 +2,7 @@
 <a href="https://www.bysat.com/">
   <picture>
     <source media="(max-width: 640px)" srcset="./assets/baiyuan-compact.svg">
-    <img src="./assets/baiyuan.svg" width="100%" alt="白猿科技 · Baiyuan Tech — 每一行代码，都有 AI 参与。">
+    <img src="./assets/baiyuan.svg" width="100%" alt="白猿科技官网 · 每一行代码，都有 AI 参与。">
   </picture>
 </a>
 </p>
@@ -38,8 +38,8 @@
       <p>用 AI 整理表格、翻译文档和修改文章。</p>
     </td>
     <td width="480" valign="top">
-      <a href="https://www.bysat.com/services#ai"><img src="./assets/baiyuan.png" width="28" align="absmiddle" alt=""> &nbsp;<strong>私有化部署</strong></a>
-      <p>将大模型部署在企业内网，支持知识库问答和智能客服。</p>
+      <a href="https://www.bysat.com/services#ai"><img src="./assets/baiyuan.png" width="28" align="absmiddle" alt=""> &nbsp;<strong>模型部署</strong></a>
+      <p>在企业内网部署大模型，支持知识库问答。</p>
     </td>
   </tr>
 </table>
