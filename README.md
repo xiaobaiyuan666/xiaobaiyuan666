@@ -7,7 +7,7 @@
 </a>
 </p>
 
-**江苏白猿网络科技有限公司** 成立于 2021 年，总部在无锡。团队从 [彩虹易支付、聚合 DNS 和聚合登录](https://www.bysat.com/products#rainbow) 起步。我们用 AI 写代码、跑测试，由工程师设计系统、审查代码并确认上线。
+**江苏白猿网络科技有限公司** 于 2021 年在无锡成立。团队早期开发了 [彩虹易支付、聚合 DNS 和聚合登录](https://www.bysat.com/products#rainbow)。现在，AI 协助我们编写和测试代码，工程师负责系统设计、代码审查和上线。
 
 ### 产品与服务
 
@@ -15,7 +15,7 @@
   <tr>
     <td width="480" valign="top">
       <a href="https://speedssh.bysat.com/"><img src="./assets/speedssh.png" width="28" align="absmiddle" alt=""> &nbsp;<strong>SpeedSSH</strong></a>
-      <p>在同一窗口用 SSH 连主机、传文件、看负载。</p>
+      <p>在一个窗口里管理服务器、传输文件和查看负载。</p>
     </td>
     <td width="480" valign="top">
       <a href="https://www.speedtoken.cn/"><img src="./assets/speedtoken.png" width="28" align="absmiddle" alt=""> &nbsp;<strong>极速词元</strong></a>
@@ -39,7 +39,7 @@
     </td>
     <td width="480" valign="top">
       <a href="https://www.bysat.com/services#ai"><img src="./assets/baiyuan.png" width="28" align="absmiddle" alt=""> &nbsp;<strong>私有化部署</strong></a>
-      <p>在内网部署大模型，接入知识库和客服系统。</p>
+      <p>将大模型部署在企业内网，支持知识库问答和智能客服。</p>
     </td>
   </tr>
 </table>
